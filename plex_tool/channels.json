@@ -1120,11 +1120,11 @@
         "Link": "https://watch.plex.tv/live-tv/channel/fifa-43"
     },
     {
-        "Title": "America\u2019s Funniest Home Videos",
+        "Title": "America's Funniest Home Videos: Holiday Edition",
         "Genre": "Comedy",
         "Language": "EN",
-        "Summary": "America's Funniest Home Videos - Watch Classic episodes of America's Funniest Home Videos now streaming free 24/7 for the first time ever!",
-        "Link": "https://watch.plex.tv/live-tv/channel/americas-funniest-home-videos"
+        "Summary": "'Tis the season for Classic holiday episodes of America's Funniest Home Videos now streaming free 24/7 all month long!",
+        "Link": "https://watch.plex.tv/live-tv/channel/americas-funniest-home-videos-holiday-edition"
     },
     {
         "Title": "Sony One | FAVES",
@@ -2856,11 +2856,11 @@
         "Link": "https://watch.plex.tv/live-tv/channel/extreme-jobs"
     },
     {
-        "Title": "Creator Television",
+        "Title": "Creator TV",
         "Genre": "Comedy",
         "Language": "EN",
-        "Summary": "Creator Television brings the funniest social stars to TV with breakout personalities, fresh shows, and nonstop entertainment.",
-        "Link": "https://watch.plex.tv/live-tv/channel/creator-television"
+        "Summary": "TV reimagined for the creator era. Watch today\u2019s boldest personalities across comedy, sports, entertainment, culture and more.",
+        "Link": "https://watch.plex.tv/live-tv/channel/creator-tv"
     },
     {
         "Title": "Cin\u00e9 Western",
@@ -3862,13 +3862,6 @@
         "Language": "EN",
         "Summary": "The Strongman Champions League is the premiere and largest international Strongman competition.",
         "Link": "https://watch.plex.tv/live-tv/channel/strongman-champions"
-    },
-    {
-        "Title": "Surf Cinema",
-        "Genre": "Sports",
-        "Language": "EN",
-        "Summary": "Surf Cinema delivers unrivaled content and captivating stories that inspire, celebrate the world of Surfing.",
-        "Link": "https://watch.plex.tv/live-tv/channel/surf-cinema"
     },
     {
         "Title": "Family Unscripted",
@@ -12292,11 +12285,11 @@
         "Link": "https://watch.plex.tv/live-tv/channel/xite-lekker-hollands"
     },
     {
-        "Title": "XITE Ultimate Throwback",
+        "Title": "XITE Kerst",
         "Genre": "Music",
         "Language": "EN",
-        "Summary": "Waan jezelf als een ware tijdreiziger met deze mix van de grootste klassiekers aller tijden.",
-        "Link": "https://watch.plex.tv/live-tv/channel/xite-ultimate-throwback"
+        "Summary": "aan jezelf als een ware tijdreiziger met deze mix van de grootste klassiekers aller tijden.",
+        "Link": "https://watch.plex.tv/live-tv/channel/xite-kerst"
     },
     {
         "Title": "XITE 80s Flashback",
@@ -13132,11 +13125,11 @@
         "Link": "https://watch.plex.tv/live-tv/channel/toon-goggles-3"
     },
     {
-        "Title": "INFAST",
+        "Title": "IRONBOAR TV",
         "Genre": "Reality",
         "Language": "DE",
-        "Summary": "INFAST: wo sich wahre Geschichten entfalten und globale Abenteuer stattfinden.",
-        "Link": "https://watch.plex.tv/live-tv/channel/infast-3"
+        "Summary": "IRONBOAR tv wo sich wahre Geschichten entfalten und globale Abenteuer stattfinden.",
+        "Link": "https://watch.plex.tv/live-tv/channel/ironboar-tv"
     },
     {
         "Title": "Ideas En 5 Minutos",
