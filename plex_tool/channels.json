@@ -1568,13 +1568,6 @@
         "Link": "https://watch.plex.tv/live-tv/channel/tony-robbins-network"
     },
     {
-        "Title": "GrowthDay Network",
-        "Genre": "Daytime TV & Games",
-        "Language": "EN",
-        "Summary": "The greatest names in self-improvement inspire you to level up every area of your life and become your best, every day!",
-        "Link": "https://watch.plex.tv/live-tv/channel/growthday-network"
-    },
-    {
         "Title": "REELZ Famous & Infamous",
         "Genre": "Reality",
         "Language": "EN",
@@ -3990,13 +3983,6 @@
         "Link": "https://watch.plex.tv/live-tv/channel/inwonder"
     },
     {
-        "Title": "PickleTV",
-        "Genre": "Sports",
-        "Language": "EN",
-        "Summary": "The next great sports channel is here and it\u2019s all about the fastest growing sport in America: Pickleball.",
-        "Link": "https://watch.plex.tv/live-tv/channel/pickletv"
-    },
-    {
         "Title": "Platos Sucios",
         "Genre": "Comedy",
         "Language": "ES",
@@ -4352,13 +4338,6 @@
         "Language": "EN",
         "Summary": "The home of physical and exciting gameshows, where you can witness unexpected challenges.",
         "Link": "https://watch.plex.tv/live-tv/channel/wipeoutxtra"
-    },
-    {
-        "Title": "GameTVGO",
-        "Genre": "Daytime TV & Games",
-        "Language": "EN",
-        "Summary": "GameTV Go is for game show junkies looking for classic game shows and competition-based programming.",
-        "Link": "https://watch.plex.tv/live-tv/channel/gametvgo-2"
     },
     {
         "Title": "The Sherlock Holmes Channel",
@@ -7077,13 +7056,6 @@
         "Link": "https://watch.plex.tv/live-tv/channel/go-wild"
     },
     {
-        "Title": "Overtime",
-        "Genre": "Sports",
-        "Language": "EN",
-        "Summary": "Overtime is the leading brand for the next generation of sports fans, telling stories of today\u2019s star athletes.",
-        "Link": "https://watch.plex.tv/live-tv/channel/overtime"
-    },
-    {
         "Title": "SWAC TV",
         "Genre": "Sports",
         "Language": "EN",
@@ -7385,13 +7357,6 @@
         "Link": "https://watch.plex.tv/live-tv/channel/iron-chef-en-espanol"
     },
     {
-        "Title": "Fight Network",
-        "Genre": "Sports",
-        "Language": "EN",
-        "Summary": "The world\u2019s premier 24/7 combat sports network dedicated to complete coverage of combat sports and professional wrestling.",
-        "Link": "https://watch.plex.tv/live-tv/channel/fight-network"
-    },
-    {
         "Title": "Vive Kanal D Drama",
         "Genre": "En Espa\u00f1ol",
         "Language": "ES",
@@ -7679,13 +7644,6 @@
         "Link": "https://watch.plex.tv/live-tv/channel/pitufo-tv-2"
     },
     {
-        "Title": "\u00daN TV",
-        "Genre": "Food, Home & Culture",
-        "Language": "ES",
-        "Summary": "\u00daN TV: Empoderando a la mujer de hoy con consejos de moda, belleza y estilo de vida. Si\u00e9ntete \u00fanico, por dentro y por fuera.",
-        "Link": "https://watch.plex.tv/live-tv/channel/un-tv-3"
-    },
-    {
         "Title": "Teletubbies",
         "Genre": "Kids & Family",
         "Language": "EN",
@@ -7817,6 +7775,13 @@
         "Language": "EN",
         "Summary": "Go behind-the-screen and catch celebrity interviews with Hollywood\u2019s hottest stars as they preview their new movies!",
         "Link": "https://watch.plex.tv/live-tv/channel/made-in-hollywood-2"
+    },
+    {
+        "Title": "Daystar Television Network",
+        "Genre": "Daytime TV & Games",
+        "Language": "EN",
+        "Summary": "Daystar has established itself as a trusted source for inspirational content, including faith-based teachings, uplifting music, and family-friendly programming.",
+        "Link": "https://watch.plex.tv/live-tv/channel/daystar-television-network"
     },
     {
         "Title": "Action News Jax",
@@ -12348,13 +12313,6 @@
         "Link": "https://watch.plex.tv/live-tv/channel/qello-concerts"
     },
     {
-        "Title": "\u00daN TV",
-        "Genre": "En Espa\u00f1ol",
-        "Language": "ES",
-        "Summary": "\u00daN TV: Empoderando a la mujer de hoy con consejos de moda, belleza y estilo de vida. Si\u00e9ntete \u00fanico, por dentro y por fuera.",
-        "Link": "https://watch.plex.tv/live-tv/channel/un-tv"
-    },
-    {
         "Title": "Revry Latinx",
         "Genre": "En Espa\u00f1ol",
         "Language": "ES",
@@ -12997,6 +12955,13 @@
         "Language": "ES",
         "Summary": "Los videos policiacos m\u00e1s exclusivos los encuentras aqu\u00ed con Carlos Jim\u00e9nez. Ning\u00fan delincuentes se escapa.",
         "Link": "https://watch.plex.tv/live-tv/channel/c4-en-alerta"
+    },
+    {
+        "Title": "Daystar Espa\u00f1ol",
+        "Genre": "En Espa\u00f1ol",
+        "Language": "ES",
+        "Summary": "Daystar Espa\u00f1ol es considera una de las redes cristianas en espa\u00f1ol de mayor crecimiento mundial.",
+        "Link": "https://watch.plex.tv/live-tv/channel/daystar-espanol"
     },
     {
         "Title": "SPIEGEL TV Konflikte",
