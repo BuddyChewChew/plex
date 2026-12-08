@@ -1169,6 +1169,13 @@
         "Link": "https://watch.plex.tv/live-tv/channel/drive-tv"
     },
     {
+        "Title": "Wedotv Cars",
+        "Genre": "Food, Home & Culture",
+        "Language": "FR",
+        "Summary": "Pr\u00e9parez-vous pour une exp\u00e9rience ultime ! wedotv Cars est votre s\u00e9same pour acc\u00e9der \u00e0 la voie rapide.",
+        "Link": "https://watch.plex.tv/live-tv/channel/wedotv-cars-4"
+    },
+    {
         "Title": "No Reservations",
         "Genre": "Food, Home & Culture",
         "Language": "EN",
@@ -4396,6 +4403,13 @@
         "Link": "https://watch.plex.tv/live-tv/channel/nhra-tv"
     },
     {
+        "Title": "World Rally Championship",
+        "Genre": "Sports",
+        "Language": "EN",
+        "Summary": "World Rally Championship: Live rally, replays & highlights.",
+        "Link": "https://watch.plex.tv/live-tv/channel/world-rally-championship"
+    },
+    {
         "Title": "Sports Illustrated TV",
         "Genre": "Sports",
         "Language": "EN",
@@ -6648,6 +6662,13 @@
         "Language": "EN",
         "Summary": "Hands-on inspiration for making your house a home.",
         "Link": "https://watch.plex.tv/live-tv/channel/at-home-with-family-handyman"
+    },
+    {
+        "Title": "Ski & Snowboard World Cup",
+        "Genre": "Sports",
+        "Language": "EN",
+        "Summary": "Live skiing, snowboarding & FIS World Cup action.",
+        "Link": "https://watch.plex.tv/live-tv/channel/ski-and-snowboard-world-cup"
     },
     {
         "Title": "SLOPES",
@@ -9660,6 +9681,13 @@
         "Link": "https://watch.plex.tv/live-tv/channel/local-now-dothan"
     },
     {
+        "Title": "CBC Docs",
+        "Genre": "Explore",
+        "Language": "EN",
+        "Summary": "What kind of documentaries do you love? CBC has true crime, history, wildlife, biographies and so much more. Stream for free, 24/7.",
+        "Link": "https://watch.plex.tv/live-tv/channel/cbc-docs"
+    },
+    {
         "Title": "Local Now Wichita Falls",
         "Genre": "News",
         "Language": "EN",
@@ -9679,6 +9707,20 @@
         "Language": "EN",
         "Summary": "Local Now Springfield",
         "Link": "https://watch.plex.tv/live-tv/channel/local-now-springfield-3"
+    },
+    {
+        "Title": "Wedotv Cars",
+        "Genre": "Food, Home & Culture",
+        "Language": "ES",
+        "Summary": "\u00a1Prep\u00e1rate para la experiencia definitiva! wedotv Cars es tu pase de acceso total al carril r\u00e1pido.",
+        "Link": "https://watch.plex.tv/live-tv/channel/wedotv-cars-3"
+    },
+    {
+        "Title": "Wedotv Cars",
+        "Genre": "Food, Home & Culture",
+        "Language": "DE",
+        "Summary": "Mach dich bereit f\u00fcr die ultimative Fahrt! wedotv Cars ist dein Ticket auf die \u00dcberholspur.",
+        "Link": "https://watch.plex.tv/live-tv/channel/wedotv-cars-2"
     },
     {
         "Title": "Local Now Bakersfield",
