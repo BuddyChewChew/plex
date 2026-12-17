@@ -420,13 +420,6 @@
         "Link": "https://watch.plex.tv/live-tv/channel/acorn-tv-mysteries-2"
     },
     {
-        "Title": "Beyond the Gates",
-        "Genre": "Bingeworthy",
-        "Language": "EN",
-        "Summary": "Welcome to Fairmont Crest, where drama and scandal are never far away. Just ask the affluent Dupree family and their neighbors.",
-        "Link": "https://watch.plex.tv/live-tv/channel/beyond-the-gates"
-    },
-    {
         "Title": "FIFA+",
         "Genre": "Sports",
         "Language": "EN",
@@ -1069,6 +1062,13 @@
         "Language": "EN",
         "Summary": "Tia Carrere (\"Wayne's World\") stars as Sydney Fox, a university professor and black belt who globe-trots after lost, stolen and rumored-to-exist artifacts and antiquities.",
         "Link": "https://watch.plex.tv/live-tv/channel/relic-hunter"
+    },
+    {
+        "Title": "Live PD Presents",
+        "Genre": "True Crime",
+        "Language": "EN",
+        "Summary": "Ride-along with real police.",
+        "Link": "https://watch.plex.tv/live-tv/channel/live-pd-presents-2"
     },
     {
         "Title": "Homicide Hunter",
@@ -2296,11 +2296,11 @@
         "Link": "https://watch.plex.tv/live-tv/channel/cinevault-classics"
     },
     {
-        "Title": "Soap Latino",
+        "Title": "Storie",
         "Genre": "Bingeworthy",
         "Language": "IT",
-        "Summary": "Il canale delle migliori telenovelas h24",
-        "Link": "https://watch.plex.tv/live-tv/channel/soap-latino"
+        "Summary": "Storie per ogni emozione",
+        "Link": "https://watch.plex.tv/live-tv/channel/storie"
     },
     {
         "Title": "Top Action",
@@ -5320,6 +5320,34 @@
         "Link": "https://watch.plex.tv/live-tv/channel/yahoo-sports-network"
     },
     {
+        "Title": "Locked On Sports Today",
+        "Genre": "Sports",
+        "Language": "EN",
+        "Summary": "From the Locked On Podcast Network, Locked On Sports Today brings you 24/7 coverage of the biggest stories in sports.",
+        "Link": "https://watch.plex.tv/live-tv/channel/locked-on-sports-today"
+    },
+    {
+        "Title": "Locked On College Sports",
+        "Genre": "Sports",
+        "Language": "EN",
+        "Summary": "Locked On College Sports brings you 24/7 coverage of the biggest stories in the college sports landscape with daily episodes.",
+        "Link": "https://watch.plex.tv/live-tv/channel/locked-on-college-sports"
+    },
+    {
+        "Title": "Locked On SEC",
+        "Genre": "Sports",
+        "Language": "EN",
+        "Summary": "Locked On SEC brings you daily coverage of the Alabama Crimson Tide, Georgia Bulldogs, LSU Tigers, and more from across the SEC.",
+        "Link": "https://watch.plex.tv/live-tv/channel/locked-on-sec"
+    },
+    {
+        "Title": "Locked On NBA",
+        "Genre": "Sports",
+        "Language": "EN",
+        "Summary": "Locked On NBA brings you 24/7 coverage of the biggest stories in the world of professional hoops, featuring daily episodes.",
+        "Link": "https://watch.plex.tv/live-tv/channel/locked-on-nba"
+    },
+    {
         "Title": "Classic Doctor Who",
         "Genre": "Adrenaline & Sci-Fi",
         "Language": "EN",
@@ -5332,6 +5360,13 @@
         "Language": "ES",
         "Summary": "Los amantes del f\u00fatbol podr\u00e1n disfrutar de documentales, series originales, repeticiones y res\u00famenes de partidos hist\u00f3ricos.",
         "Link": "https://watch.plex.tv/live-tv/channel/fifa-29"
+    },
+    {
+        "Title": "Locked On MLB",
+        "Genre": "Sports",
+        "Language": "EN",
+        "Summary": "Locked On MLB brings you daily coverage of the biggest stories and performances across Major League Baseball.",
+        "Link": "https://watch.plex.tv/live-tv/channel/locked-on-mlb"
     },
     {
         "Title": "FIFA+",
@@ -7012,6 +7047,13 @@
         "Language": "EN",
         "Summary": "Paws, claws and maybe some jaws. Get your furry fix with our wild collection of shows featuring your favorite pets.",
         "Link": "https://watch.plex.tv/live-tv/channel/paws-and-claws"
+    },
+    {
+        "Title": "Dogs Behaving Very Badly",
+        "Genre": "Explore",
+        "Language": "EN",
+        "Summary": "When man\u2019s best friend becomes an owner\u2019s worst nightmare, dog expert Graeme Hall tackles the canine chaos.",
+        "Link": "https://watch.plex.tv/live-tv/channel/dogs-behaving-very-badly"
     },
     {
         "Title": "wedo movies",
@@ -9623,6 +9665,13 @@
         "Language": "DE",
         "Summary": "Der Kanal mit den besten deutschen Krankenhaus-Serien! Ber\u00fchrende Schicksale, Liebschaften und der ganz normale Klinik-Wahnsinn.",
         "Link": "https://watch.plex.tv/live-tv/channel/herzfrequenz"
+    },
+    {
+        "Title": "L'ispettore Derrick",
+        "Genre": "Classics",
+        "Language": "IT",
+        "Summary": "L\u2019ispettore Derrick e il suo assistente Harry Klein indagano sui crimini di Monaco di Baviera, tra misteri e segreti inconfessati.",
+        "Link": "https://watch.plex.tv/live-tv/channel/lispettore-derrick"
     },
     {
         "Title": "Cop Stories / Schnell ermittelt",
