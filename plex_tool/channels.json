@@ -273,6 +273,13 @@
         "Link": "https://watch.plex.tv/live-tv/channel/the-walking-dead-universe-2"
     },
     {
+        "Title": "Narcos",
+        "Genre": "Bingeworthy",
+        "Language": "EN",
+        "Summary": "A chronicled look at the criminal exploits of Colombian drug lord Pablo Escobar, as well as the many other drug kingpins who plagued the country through the years.",
+        "Link": "https://watch.plex.tv/live-tv/channel/narcos"
+    },
+    {
         "Title": "Ghosts",
         "Genre": "Comedy",
         "Language": "EN",
@@ -376,6 +383,13 @@
         "Language": "EN",
         "Summary": "Television comedies from the 70s 80s & 90s and more. The shows we watched each week featuring the characters and stars who still make us laugh today.",
         "Link": "https://watch.plex.tv/live-tv/channel/get-comedy"
+    },
+    {
+        "Title": "F is for Family",
+        "Genre": "Comedy",
+        "Language": "EN",
+        "Summary": "Follow the Murphy family back to the 1970s, when kids roamed wild, beer flowed freely and nothing came between a man and his TV.",
+        "Link": "https://watch.plex.tv/live-tv/channel/f-is-for-family"
     },
     {
         "Title": "Crunchyroll",
@@ -1358,11 +1372,11 @@
         "Link": "https://watch.plex.tv/live-tv/channel/western-bound"
     },
     {
-        "Title": "Circle Country",
+        "Title": "Porchlight",
         "Genre": "Classics",
         "Language": "EN",
-        "Summary": "Circle Country is dedicated to country music and lifestyle by putting fans inside the circle of everything country.",
-        "Link": "https://watch.plex.tv/live-tv/channel/circle-country"
+        "Summary": "Classic westerns, timeless sitcoms, and movies that feel like home. Porchlight: where great stories never fade.",
+        "Link": "https://watch.plex.tv/live-tv/channel/porchlight"
     },
     {
         "Title": "CTV Movies",
@@ -3283,6 +3297,20 @@
         "Link": "https://watch.plex.tv/live-tv/channel/jade-fever"
     },
     {
+        "Title": "Swamp People",
+        "Genre": "Reality",
+        "Language": "EN",
+        "Summary": "Thrilling alligator hunts in Louisiana's swamps.",
+        "Link": "https://watch.plex.tv/live-tv/channel/swamp-people"
+    },
+    {
+        "Title": "Mountain Men",
+        "Genre": "Reality",
+        "Language": "EN",
+        "Summary": "Epic survival series following rugged men battling the elements, wildlife, and isolation to live off the grid.",
+        "Link": "https://watch.plex.tv/live-tv/channel/mountain-men"
+    },
+    {
         "Title": "Bizarre Foods with Andrew Zimmern",
         "Genre": "Food, Home & Culture",
         "Language": "EN",
@@ -4354,13 +4382,6 @@
         "Link": "https://watch.plex.tv/live-tv/channel/the-sherlock-holmes-channel"
     },
     {
-        "Title": "NESN NATION",
-        "Genre": "Sports",
-        "Language": "EN",
-        "Summary": "NESN NATION delivers New England sports with original shows and live coverage for fans of the Red Sox, Bruins, and more.",
-        "Link": "https://watch.plex.tv/live-tv/channel/nesn-nation"
-    },
-    {
         "Title": "MyTime Movie Network",
         "Genre": "Movies",
         "Language": "PT",
@@ -5320,6 +5341,13 @@
         "Link": "https://watch.plex.tv/live-tv/channel/yahoo-sports-network"
     },
     {
+        "Title": "Locked On NFL",
+        "Genre": "Sports",
+        "Language": "EN",
+        "Summary": "Locked On NFL brings you 24/7 coverage of the biggest stories in the world of professional football.",
+        "Link": "https://watch.plex.tv/live-tv/channel/locked-on-nfl"
+    },
+    {
         "Title": "Locked On Sports Today",
         "Genre": "Sports",
         "Language": "EN",
@@ -5740,13 +5768,6 @@
         "Link": "https://watch.plex.tv/live-tv/channel/anime-24-7"
     },
     {
-        "Title": "Sonic The Hedgehog",
-        "Genre": "Kids & Family",
-        "Language": "EN",
-        "Summary": "Sonic The Hedgehog 24/7.",
-        "Link": "https://watch.plex.tv/live-tv/channel/sonic-the-hedgehog"
-    },
-    {
         "Title": "Animation+",
         "Genre": "Global",
         "Language": "EN",
@@ -5801,6 +5822,13 @@
         "Language": "EN",
         "Summary": "First digital entertainment network serving Asian American audiences and Asian pop culture cinema & TV fans",
         "Link": "https://watch.plex.tv/live-tv/channel/joysauce"
+    },
+    {
+        "Title": "Genie K-Movie",
+        "Genre": "Global",
+        "Language": "EN",
+        "Summary": "Enjoy Korean movies on Genie K-Movie!",
+        "Link": "https://watch.plex.tv/live-tv/channel/genie-k-movie"
     },
     {
         "Title": "Runtime",
@@ -7133,18 +7161,18 @@
         "Link": "https://watch.plex.tv/live-tv/channel/team-usa-tv"
     },
     {
-        "Title": "More than Sports TV",
-        "Genre": "Sports",
-        "Language": "DE",
-        "Summary": "More Than Sports TV setzt auf starkes und rasantes Programm: American Football, Rugby, Fighting, eSport, Motorsport & mehr.",
-        "Link": "https://watch.plex.tv/live-tv/channel/more-than-sports-tv"
-    },
-    {
         "Title": "Caught in Providence",
         "Genre": "Daytime TV & Games",
         "Language": "EN",
         "Summary": "Judge Caprio takes a compassionate, empathetic and no-nonsense approach to a variety of traffic, parking and other violations.",
         "Link": "https://watch.plex.tv/live-tv/channel/caught-in-providence"
+    },
+    {
+        "Title": "Amazon Live",
+        "Genre": "Daytime TV & Games",
+        "Language": "EN",
+        "Summary": "Amazon Live - The Watch & Shop Channel",
+        "Link": "https://watch.plex.tv/live-tv/channel/amazon-live"
     },
     {
         "Title": "Wonder",
@@ -7707,13 +7735,6 @@
         "Link": "https://watch.plex.tv/live-tv/channel/pitufo-tv-2"
     },
     {
-        "Title": "Teletubbies",
-        "Genre": "Kids & Family",
-        "Language": "EN",
-        "Summary": "Experience the Teletubbies like never before! Join Tinky-Winky, Dipsy, Laa-Laa, and Po as they laugh, dance, and explore the magical world of Teletubbyland.",
-        "Link": "https://watch.plex.tv/live-tv/channel/teletubbies"
-    },
-    {
         "Title": "Baby Einstein",
         "Genre": "Kids & Family",
         "Language": "EN",
@@ -7740,13 +7761,6 @@
         "Language": "EN",
         "Summary": "Bienvenidos a Historias de Coraz\u00f3n: series y pel\u00edculas de amor y relaciones, desde romances dulces hasta dramas intensos.",
         "Link": "https://watch.plex.tv/live-tv/channel/historias-de-corazon-2"
-    },
-    {
-        "Title": "Strawberry Shortcake",
-        "Genre": "Kids & Family",
-        "Language": "EN",
-        "Summary": "Strawberry Shortcake and her friends learn valuable lessons about friendship and about their lives while they explore and experience all kinds of adventures in Strawberryland.",
-        "Link": "https://watch.plex.tv/live-tv/channel/strawberry-shortcake"
     },
     {
         "Title": "Rig TV",
@@ -7978,6 +7992,216 @@
         "Language": "EN",
         "Summary": "Catch six decades of primetime TV hits like THE BEVERLY HILLBILLIES, BONANZA, HIGHWAY TO HEAVEN and DRAGNET all day long.",
         "Link": "https://watch.plex.tv/live-tv/channel/filmrise-classic-tv"
+    },
+    {
+        "Title": "WNEP",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on WNEP",
+        "Link": "https://watch.plex.tv/live-tv/channel/wnep"
+    },
+    {
+        "Title": "WWL",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on WWL",
+        "Link": "https://watch.plex.tv/live-tv/channel/wwl"
+    },
+    {
+        "Title": "WATN",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on WATN",
+        "Link": "https://watch.plex.tv/live-tv/channel/watn"
+    },
+    {
+        "Title": "WGRZ",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on WGRZ",
+        "Link": "https://watch.plex.tv/live-tv/channel/wgrz"
+    },
+    {
+        "Title": "WHAS",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on WHAS",
+        "Link": "https://watch.plex.tv/live-tv/channel/whas"
+    },
+    {
+        "Title": "WFMY",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on WFMY",
+        "Link": "https://watch.plex.tv/live-tv/channel/wfmy"
+    },
+    {
+        "Title": "WTLV",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on WTLV",
+        "Link": "https://watch.plex.tv/live-tv/channel/wtlv"
+    },
+    {
+        "Title": "WVEC",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on WVEC",
+        "Link": "https://watch.plex.tv/live-tv/channel/wvec"
+    },
+    {
+        "Title": "WZZM",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on WZZM",
+        "Link": "https://watch.plex.tv/live-tv/channel/wzzm"
+    },
+    {
+        "Title": "WPMT",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on WPMT",
+        "Link": "https://watch.plex.tv/live-tv/channel/wpmt"
+    },
+    {
+        "Title": "KVUE",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on KVUE",
+        "Link": "https://watch.plex.tv/live-tv/channel/kvue"
+    },
+    {
+        "Title": "KENS",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on KENS",
+        "Link": "https://watch.plex.tv/live-tv/channel/kens"
+    },
+    {
+        "Title": "WBNS",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on WBNS",
+        "Link": "https://watch.plex.tv/live-tv/channel/wbns"
+    },
+    {
+        "Title": "KFMB",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on KFMB",
+        "Link": "https://watch.plex.tv/live-tv/channel/kfmb"
+    },
+    {
+        "Title": "WTIC",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on WTIC",
+        "Link": "https://watch.plex.tv/live-tv/channel/wtic"
+    },
+    {
+        "Title": "WTHR",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on WTHR",
+        "Link": "https://watch.plex.tv/live-tv/channel/wthr"
+    },
+    {
+        "Title": "KGW",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on KGW",
+        "Link": "https://watch.plex.tv/live-tv/channel/kgw"
+    },
+    {
+        "Title": "KSDK",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on KSDK",
+        "Link": "https://watch.plex.tv/live-tv/channel/ksdk"
+    },
+    {
+        "Title": "WCNC",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on WCNC",
+        "Link": "https://watch.plex.tv/live-tv/channel/wcnc"
+    },
+    {
+        "Title": "KXTV",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on KXTV",
+        "Link": "https://watch.plex.tv/live-tv/channel/kxtv"
+    },
+    {
+        "Title": "WKYC",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on WKYC",
+        "Link": "https://watch.plex.tv/live-tv/channel/wkyc"
+    },
+    {
+        "Title": "KUSA",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on KUSA",
+        "Link": "https://watch.plex.tv/live-tv/channel/kusa"
+    },
+    {
+        "Title": "KING",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on KING",
+        "Link": "https://watch.plex.tv/live-tv/channel/king"
+    },
+    {
+        "Title": "KARE",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on KARE",
+        "Link": "https://watch.plex.tv/live-tv/channel/kare"
+    },
+    {
+        "Title": "KPNX",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on KPNX",
+        "Link": "https://watch.plex.tv/live-tv/channel/kpnx"
+    },
+    {
+        "Title": "WTSP",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on WTSP",
+        "Link": "https://watch.plex.tv/live-tv/channel/wtsp"
+    },
+    {
+        "Title": "KHOU",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on KHOU",
+        "Link": "https://watch.plex.tv/live-tv/channel/khou"
+    },
+    {
+        "Title": "WXIA",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on WXIA",
+        "Link": "https://watch.plex.tv/live-tv/channel/wxia"
+    },
+    {
+        "Title": "WUSA",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on WUSA",
+        "Link": "https://watch.plex.tv/live-tv/channel/wusa"
+    },
+    {
+        "Title": "WFAA",
+        "Genre": "News",
+        "Language": "EN",
+        "Summary": "24/7 News on WFAA",
+        "Link": "https://watch.plex.tv/live-tv/channel/wfaa"
     },
     {
         "Title": "Wineman",
@@ -9520,6 +9744,13 @@
         "Link": "https://watch.plex.tv/live-tv/channel/local-now-redding"
     },
     {
+        "Title": "Rachael Ray Presents",
+        "Genre": "Food, Home & Culture",
+        "Language": "EN",
+        "Summary": "Comfort Food with Rachael Ray.",
+        "Link": "https://watch.plex.tv/live-tv/channel/rachael-ray-presents"
+    },
+    {
         "Title": "Local Now Parkersburg",
         "Genre": "News",
         "Language": "EN",
@@ -9539,6 +9770,34 @@
         "Language": "EN",
         "Summary": "Local Now Missoula",
         "Link": "https://watch.plex.tv/live-tv/channel/local-now-missoula"
+    },
+    {
+        "Title": "AMC Stories",
+        "Genre": "Bingeworthy",
+        "Language": "DE",
+        "Summary": "Erlebe fesselnde AMC Produktionen - von preisgekr\u00f6nten Dramen bis zu unterhaltsamer Comedy.",
+        "Link": "https://watch.plex.tv/live-tv/channel/amc-stories"
+    },
+    {
+        "Title": "All Romance",
+        "Genre": "Movies",
+        "Language": "DE",
+        "Summary": "Dein Channel f\u00fcrs Herz! Tauche ein in die Welt der sch\u00f6nsten Rom-Coms und Liebesfilme und verliebe dich neu!",
+        "Link": "https://watch.plex.tv/live-tv/channel/all-romance"
+    },
+    {
+        "Title": "ARTFLIX - Filmklassiker",
+        "Genre": "Movies",
+        "Language": "DE",
+        "Summary": "Artflix bietet eine riesige Auswahl an exklusiv kolorierten Filmklassikern, Film Noir und Arthouse-Titeln aller Genres in HD.",
+        "Link": "https://watch.plex.tv/live-tv/channel/artflix-filmklassiker"
+    },
+    {
+        "Title": "Crimify",
+        "Genre": "Bingeworthy",
+        "Language": "DE",
+        "Summary": "Willkommen bei Crimify! D\u00fcstere Verbrechen, packende Thriller und emotionale Dramen \u2013 der perfekte Mix aus bester Unterhaltung.",
+        "Link": "https://watch.plex.tv/live-tv/channel/crimify"
     },
     {
         "Title": "Local Now Joplin",
